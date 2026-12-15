@@ -58,6 +58,8 @@ small{font-weight:600;color:var(--muted)}
 .card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(8,63,99,.14)}
 .card .thumb{background:linear-gradient(180deg,#F3FBFD,#E1F3F8);border-radius:10px;display:flex;align-items:center;justify-content:center;height:110px}
 .card .thumb img{max-height:100px;width:auto}
+.card .thumb.ph{overflow:hidden;padding:0}
+.card .thumb.ph img{width:100%;height:100%;max-height:none;object-fit:cover}
 .card .nm{font-weight:800;margin-top:8px;line-height:1.25}
 .card .sci{font-style:italic;color:var(--muted);font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
