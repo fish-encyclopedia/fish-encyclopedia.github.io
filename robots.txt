@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://myfishencyclopedia-coder.github.io/sitemap.xml
+Sitemap: https://fish-encyclopedia.github.io/sitemap.xml
